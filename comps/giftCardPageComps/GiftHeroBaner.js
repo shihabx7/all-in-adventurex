@@ -4,6 +4,14 @@ import Script from "next/script";
 
 import BanerBox from "./BanerBox";
 const GiftHeroBaner = (props) => {
+  const copyToClipboard = async (textToCopy) => {
+    try {
+      await navigator.clipboard.writeText(textToCopy);
+      alert("Coupon Code copied to clipboard!");
+    } catch (err) {
+      alert("Failed to Coupon Code. Please try again.");
+    }
+  };
   return (
     <>
       <Script src="https://fareharbor.com/embeds/api/v1/?autolightframe=yes" />
@@ -124,7 +132,8 @@ const GiftHeroBaner = (props) => {
                 <div className="gift-baner-content">
                   <div className="max-w-[460px] lg:max-w-[500px]">
                     <h1 className="text-[#4A2F03] text-[14px] rm:text-[16px] md:text-[1.65rem] lg:text-[24px] 2xl:text-[28px] uppercase font-semibold">
-                      ESCAPE ROOM GIFT CARDS
+                      {/*ESCAPE ROOM GIFT CARDS*/}
+                      ALL IN ADVENTURES GIFT CARDS
                     </h1>
                     <h2 className="text-[36px] md:text-[48px] lg:text-[42px] xl:text-[54px] 3xl:text-[60px] leading-[1.2] text-[#CA9342] font-os font-bold">
                       <span>GIVE THE GIFT OF ADVENTURE</span>
@@ -140,7 +149,7 @@ const GiftHeroBaner = (props) => {
                   {/* =======card content List========  */}
                   <div className="gift-hero-list-box mt-4  lg:mt-6 text-[#2E2E2E] md:text-[1.15rem] lg:text-[.94rem] xl:text-[1.18rem]">
                     {/* =======card content List offer========  */}
-
+                    "", "", "", "",
                     {/* =======card content List offer========  */}
                     <div className="gh-item flex justify-start space-x-2 items-start md:items-center my-3">
                       <img
@@ -150,7 +159,9 @@ const GiftHeroBaner = (props) => {
                       ></img>
 
                       <p className="it ">
-                        Unforgettable experiences that last a lifetime
+                        {/*Unforgettable experiences that last a lifetime*/}
+                        Black Friday Week: <strong>25% OFF</strong> all Gift
+                        Cards with code <strong>GIFT25</strong>
                       </p>
                     </div>
                     <div className="gh-item flex justify-start space-x-2 items-start md:items-center my-3">
@@ -160,8 +171,10 @@ const GiftHeroBaner = (props) => {
                         alt=" All in Adventures gift card icon showcasing a vibrant design, symbolizing adventure and excitement in gift-giving."
                       ></img>
                       <p className="it">
-                        Exciting adventures for family, friends, couples, and
-                        co-workers
+                        {/*Exciting adventures for family, friends, couples, and
+                        co-workers*/}
+                        Offer valid Monday, <strong>Nov 23</strong> through
+                        Sunday, <strong>Nov 29</strong> only
                       </p>
                     </div>
                     <div className="gh-item flex justify-start space-x-2 items-start md:items-center my-3">
@@ -171,8 +184,10 @@ const GiftHeroBaner = (props) => {
                         alt=" All in Adventures gift card icon showcasing a vibrant design, symbolizing adventure and excitement in gift-giving."
                       ></img>
                       <p className="it">
-                        Perfect for all ages (6+) and skill levels—great for any
-                        occasion
+                        {/* Perfect for all ages (6+) and skill levels—great for any
+                        occasion*/}
+                        All In Adventures Gift Cards <strong>NEVER</strong>{" "}
+                        expire
                       </p>
                     </div>
                     <div className="gh-item flex justify-start space-x-2 items-start md:items-center my-3">
@@ -182,9 +197,11 @@ const GiftHeroBaner = (props) => {
                         alt=" All in Adventures gift card icon showcasing a vibrant design, symbolizing adventure and excitement in gift-giving."
                       ></img>
                       <p className="it">
-                        Stock up for the holidays and redeem anytime
+                        {/*Stock up for the holidays and redeem anytime*/}
+                        Perfect for all ages (6+) and skill levels
                       </p>
                     </div>
+                    {/*=======================
                     <div className="gh-item flex justify-start space-x-2 items-start md:items-center my-3">
                       <img
                         className="w-[26px] xl:w-[30px]"
@@ -193,10 +210,11 @@ const GiftHeroBaner = (props) => {
                       ></img>
                       <p className="it">Our gift cards never expire</p>
                     </div>
+                    ==========================*/}
                   </div>
                   {/* =======card content List end========  */}
                   {/* =======card content btn========  */}
-                  <div className="mt-9 md:mt-10">
+                  <div className="mt-9 md:mt-10 flex flex-col md:flex-row items-start md:items-center space-y-3 md:space-y-0 md:space-x-12 lg:space-x-8 xl:space-x-10">
                     <GiftHeroBtn
                       setShowGiftBookingList={
                         props.setShowGiftBookingList
@@ -207,6 +225,18 @@ const GiftHeroBaner = (props) => {
                         props.giftBooking ? props.giftBooking : false
                       }
                     />
+                    <button
+                      onClick={() => copyToClipboard("GIFT25")}
+                      className="min-w-[258px] rounded-md border-2 bg-black/5 border-dashed border-red-600 hover:bg-transparent hover:border-red-700 py-2 px-3 text-[#4A4A4A] text-[.9rem] rm:text-[.96rem] md:text-[1.05rem] lg:text-[1rem] xl:text-[1.01rem] 2xl:text-[1.1rem] "
+                    >
+                      <p>
+                        use code{" "}
+                        <span className="font-semibold text-[#B3121A] text-[1.1rem] md:text-[1.25rem]">
+                          GIFT25
+                        </span>{" "}
+                        at checkout
+                      </p>
+                    </button>
                   </div>
                 </div>
               </div>
@@ -214,7 +244,7 @@ const GiftHeroBaner = (props) => {
               <div className="w-full order-1 lg:order-2 lg:max-w-[48%] xl:max-w-[46%] gift-img">
                 <img
                   alt="A dynamic gift card illustration that embodies adventure, suitable for those seeking unique outdoor experiences."
-                  src="/assets/gift-images/hero/All-In-Adventures-Gift-Card-hero.png"
+                  src="/assets/gift-images/all-in-adventures-gift-card-black-friday-26.jpg"
                 ></img>
               </div>
             </div>
