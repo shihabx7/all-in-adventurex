@@ -191,10 +191,10 @@ const GiftHeroBaner = (props) => {
                         alt=" All in Adventures gift card icon showcasing a vibrant design, symbolizing adventure and excitement in gift-giving."
                       ></img>
                       <p className="it">
-                       Stock up for the holidays and redeem anytime
+                        Stock up for the holidays and redeem anytime
                       </p>
                     </div>
-                    {/*=======================
+
                     <div className="gh-item flex justify-start space-x-2 items-start md:items-center my-3">
                       <img
                         className="w-[26px] xl:w-[30px]"
@@ -203,7 +203,6 @@ const GiftHeroBaner = (props) => {
                       ></img>
                       <p className="it">Our gift cards never expire</p>
                     </div>
-                    ==========================*/}
                   </div>
                   {/* =======card content List end========  */}
                   {/* =======card content btn========  */}
@@ -225,7 +224,7 @@ const GiftHeroBaner = (props) => {
               <div className="w-full order-1 lg:order-2 lg:max-w-[48%] xl:max-w-[46%] gift-img">
                 <img
                   alt="A dynamic gift card illustration that embodies adventure, suitable for those seeking unique outdoor experiences."
-                  src="/assets/gift-images/hero/all-in-adventures-gift-card-hero.png"
+                  src="/assets/gift-images/hero/allinadventures-gift-card-hero.png"
                 ></img>
               </div>
             </div>
